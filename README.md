@@ -24,6 +24,10 @@ Welcome to the learning electronics repository! This is a collection of my hand-
 
 - [learn.adafruit.com](https://learn.adafruit.com/) - The best place for follow-along guides for electronics projects from microcontrollers, IOT devices, Raspberry Pis, Robotics, and so much more.
 
+
+### Repositories
+- [awesome-electronics](https://github.com/kitspace/awesome-electronics) - Monolithic collection of electronics resources vetted by volunteers. Definitely check this out.
+  
 ### Communities
 
 - [Adafruit Community Discord](http://adafru.it/discord) - Best place for welcoming, warm support for learning electronics and tons of community support, without the ego. Great for those new to electronics
