@@ -24,6 +24,8 @@ Welcome to the learning electronics repository! This is a collection of my hand-
 
 - [learn.adafruit.com](https://learn.adafruit.com/) - The best place for follow-along guides for electronics projects from microcontrollers, IOT devices, Raspberry Pis, Robotics, and so much more.
 
+- [CircuitStreak.com](https://circuitstreak.com/) - Free browser-based interactive circuit analysis practice problems (KVL, KCL, Thévenin, op-amps, diodes, AC phasors, filters, resonance, and RLC step response) with instant sign/unit checking, animated current flow, and deterministic step-by-step derivations.
+
 
 ### Repositories
 - [awesome-electronics](https://github.com/kitspace/awesome-electronics) - Monolithic collection of electronics resources vetted by volunteers. Definitely check this out.
